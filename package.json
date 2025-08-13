@@ -1,0 +1,25 @@
+{
+  "name": "sage-token-refresher",
+  "version": "1.0.0",
+  "description": "Standalone Sage OAuth token refresher for EC2 deployment",
+  "main": "sage-token-refresher.js",
+  "scripts": {
+    "start": "node sage-token-refresher.js",
+    "dev": "nodemon sage-token-refresher.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop sage-refresher",
+    "pm2:restart": "pm2 restart sage-refresher",
+    "pm2:logs": "pm2 logs sage-refresher"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": ["sage", "oauth", "token", "refresh", "ec2"],
+  "author": "",
+  "license": "MIT"
+}
